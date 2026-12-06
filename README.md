@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi, I'm Zhen Yang 👋
 
-<!--
-**Thomas-Y-Z/Thomas-Y-Z** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year CS PhD student at **Purdue University**. I work on **reinforcement learning for LLM reasoning**, **LLM post-training & agents**, trustworthy ML, and efficient LLM serving.
 
-Here are some ideas to get you started:
+**Publications**
+- **Boosting LLM Reasoning via Human-Inspired Reward Shaping** (T2T) — *NeurIPS 2026*, co-first author · [arXiv](https://arxiv.org/abs/2602.04265)
+- **Trustworthy Machine Learning through Data-Specific Indistinguishability** — *ICML 2025* · [paper](https://proceedings.mlr.press/v267/xiao25h.html) · [code](https://github.com/Thomas-Y-Z/Data-Specific-Indistinguishability)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Competitions**
+- 3rd place, Ubiquant AI Inference Contest (vLLM-based serving with SLO-aware scheduling)
+- Finalist, Ubiquant Ubipoker AI Competition (behavioral cloning + self-play RL)
+
+**Tools**: Python · PyTorch · C/C++ · CUDA · vLLM · Slurm (multi-node GPU training)
+
+📫 tommy.zhen.y@gmail.com
