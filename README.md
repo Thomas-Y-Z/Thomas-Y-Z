@@ -1,6 +1,6 @@
 ### Hi, I'm Zhen Yang 👋
 
-First-year CS PhD student at **Purdue University**. I work on **reinforcement learning for LLM reasoning**, **LLM post-training & agents**, trustworthy ML, and efficient LLM serving.
+First-year CS PhD student at **Purdue University**, working on machine learning. My recent work covers RL for LLM reasoning and trustworthy ML.
 
 **Publications**
 - **Boosting LLM Reasoning via Human-Inspired Reward Shaping** (T2T) — *NeurIPS 2026*, co-first author · [arXiv](https://arxiv.org/abs/2602.04265)
@@ -12,4 +12,4 @@ First-year CS PhD student at **Purdue University**. I work on **reinforcement le
 
 **Tools**: Python · PyTorch · C/C++ · CUDA · vLLM · Slurm (multi-node GPU training)
 
-📫 tommy.zhen.y@gmail.com
+📫 tommy.zhen.y@gmail.com · [LinkedIn](https://www.linkedin.com/in/thomas-zhen-yang)
